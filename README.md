@@ -120,6 +120,3 @@ Optimize discount strategies
 Focus marketing on high-value customer segments
 Increase targeted campaigns for repeat buyers
 
-🚀 How to Run This Project
-1. Clone the Repository
-2. 
